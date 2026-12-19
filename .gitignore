@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+results/
+.uv-cache/
+.local_deps/
+tmp/
+**/.vscode/
+**/.pytest_cache/
+*.zip
+arcadia_cs/
+cloud_ch9_202258036/
+review_ch9_202258036/
+starter/
+/reports/
+/프로젝트_전체_인수인계_프롬프트.md
+
