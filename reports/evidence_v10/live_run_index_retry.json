@@ -1,0 +1,22 @@
+[
+  {
+    "case": "emotion_sad_used",
+    "nickname": "서리마법사",
+    "message": "서리 마법석을 실수로 써버렸어요. 너무 속상한데 환불이 안 되나요?",
+    "exit_code": 0,
+    "seconds_wall": 29.167,
+    "log_saved": true,
+    "result_file": "emotion_sad_used_retry.jsonl",
+    "console_file": "emotion_sad_used_retry.txt"
+  },
+  {
+    "case": "emotion_uncertain",
+    "nickname": "은하수호자",
+    "message": "계정 상태가 걱정돼요. 제가 화가 난 건지 놀란 건지 잘 모르겠고 어떻게 해야 할지 모르겠어요.",
+    "exit_code": 0,
+    "seconds_wall": 35.158,
+    "log_saved": true,
+    "result_file": "emotion_uncertain_retry.jsonl",
+    "console_file": "emotion_uncertain_retry.txt"
+  }
+]

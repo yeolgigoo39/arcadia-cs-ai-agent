@@ -1,0 +1,32 @@
+[
+  {
+    "case": "emotion_sad_used",
+    "nickname": "서리마법사",
+    "message": "서리 마법석을 실수로 써버렸어요. 너무 속상한데 환불이 안 되나요?",
+    "exit_code": 0,
+    "seconds_wall": 45.87,
+    "log_saved": true,
+    "result_file": "emotion_sad_used_latest2.jsonl",
+    "console_file": "emotion_sad_used_latest2.txt"
+  },
+  {
+    "case": "emotion_security",
+    "nickname": "은하수호자",
+    "message": "제가 접속하지 않은 해외 로그인 기록이 보여요. 계정이 도용된 것 같아 불안합니다.",
+    "exit_code": 0,
+    "seconds_wall": 42.147,
+    "log_saved": true,
+    "result_file": "emotion_security_latest2.jsonl",
+    "console_file": "emotion_security_latest2.txt"
+  },
+  {
+    "case": "emotion_uncertain",
+    "nickname": "은하수호자",
+    "message": "계정 상태가 걱정돼요. 제가 화가 난 건지 놀란 건지 잘 모르겠고 어떻게 해야 할지 모르겠어요.",
+    "exit_code": 0,
+    "seconds_wall": 44.005,
+    "log_saved": true,
+    "result_file": "emotion_uncertain_latest2.jsonl",
+    "console_file": "emotion_uncertain_latest2.txt"
+  }
+]

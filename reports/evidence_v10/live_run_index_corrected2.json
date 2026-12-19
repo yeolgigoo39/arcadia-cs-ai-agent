@@ -1,0 +1,12 @@
+[
+  {
+    "case": "emotion_sad_used",
+    "nickname": "서리마법사",
+    "message": "서리 마법석을 실수로 써버렸어요. 너무 속상한데 환불이 안 되나요?",
+    "exit_code": 0,
+    "seconds_wall": 64.851,
+    "log_saved": true,
+    "result_file": "emotion_sad_used_corrected2.jsonl",
+    "console_file": "emotion_sad_used_corrected2.txt"
+  }
+]

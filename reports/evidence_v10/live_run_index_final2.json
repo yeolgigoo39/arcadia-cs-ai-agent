@@ -1,0 +1,42 @@
+[
+  {
+    "case": "emotion_neutral",
+    "nickname": "바람궁수",
+    "message": "방금 산 바람날개 스킨 환불돼요?",
+    "exit_code": 0,
+    "seconds_wall": 59.541,
+    "log_saved": true,
+    "result_file": "emotion_neutral_final2.jsonl",
+    "console_file": "emotion_neutral_final2.txt"
+  },
+  {
+    "case": "emotion_anxious",
+    "nickname": "바람궁수",
+    "message": "방금 산 바람날개 스킨 환불돼요? 이 상황이 불안해요.",
+    "exit_code": 0,
+    "seconds_wall": 33.44,
+    "log_saved": true,
+    "result_file": "emotion_anxious_final2.jsonl",
+    "console_file": "emotion_anxious_final2.txt"
+  },
+  {
+    "case": "emotion_angry_duplicate",
+    "nickname": "별빛기사",
+    "message": "10월 14일에 산 별빛 소환 상자 결제가 두 번 된 것 같아요. 너무 화나고 억울합니다.",
+    "exit_code": 0,
+    "seconds_wall": 34.312,
+    "log_saved": true,
+    "result_file": "emotion_angry_duplicate_final2.jsonl",
+    "console_file": "emotion_angry_duplicate_final2.txt"
+  },
+  {
+    "case": "emotion_sad_used",
+    "nickname": "서리마법사",
+    "message": "서리 마법석을 실수로 써버렸어요. 너무 속상한데 환불이 안 되나요?",
+    "exit_code": 0,
+    "seconds_wall": 33.208,
+    "log_saved": true,
+    "result_file": "emotion_sad_used_final2.jsonl",
+    "console_file": "emotion_sad_used_final2.txt"
+  }
+]

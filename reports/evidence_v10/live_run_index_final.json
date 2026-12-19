@@ -1,0 +1,22 @@
+[
+  {
+    "case": "emotion_angry_duplicate",
+    "nickname": "별빛기사",
+    "message": "10월 14일에 산 별빛 소환 상자 결제가 두 번 된 것 같아요. 너무 화나고 억울합니다.",
+    "exit_code": 0,
+    "seconds_wall": 36.032,
+    "log_saved": true,
+    "result_file": "emotion_angry_duplicate_final.jsonl",
+    "console_file": "emotion_angry_duplicate_final.txt"
+  },
+  {
+    "case": "emotion_security",
+    "nickname": "은하수호자",
+    "message": "제가 접속하지 않은 해외 로그인 기록이 보여요. 계정이 도용된 것 같아 불안합니다.",
+    "exit_code": 0,
+    "seconds_wall": 30.074,
+    "log_saved": true,
+    "result_file": "emotion_security_final.jsonl",
+    "console_file": "emotion_security_final.txt"
+  }
+]

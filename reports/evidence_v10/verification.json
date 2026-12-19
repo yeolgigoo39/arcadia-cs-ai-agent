@@ -1,0 +1,1134 @@
+{
+  "implementation": "현재 프로젝트 코드, 정책 PDF 버전 2.1, MCP 서버 원본",
+  "live_cases": [
+    {
+      "label": "중립",
+      "file": "emotion_neutral_latest.jsonl",
+      "run_id": "20261219T141323_6be909",
+      "question": "방금 산 바람날개 스킨 환불돼요?",
+      "nickname": "바람궁수",
+      "emotion": "중립",
+      "uncertain": false,
+      "expected_emotion": "중립",
+      "intent": "refund",
+      "status": "approved_mock",
+      "seconds_graph": 35.652,
+      "gate": "ready",
+      "tools": [
+        "match_player_nickname",
+        "match_player_nickname",
+        "list_payments",
+        "get_account_status",
+        "get_account_status",
+        "search_policy",
+        "list_payments",
+        "list_payments",
+        "get_payment_history",
+        "get_payment_history"
+      ],
+      "policies": [
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.1",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.3",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.2",
+          "matches_pdf": true
+        }
+      ],
+      "records": [
+        {
+          "kind": "account",
+          "id": "U1004",
+          "matches_server": true
+        },
+        {
+          "kind": "payment",
+          "id": "P1004",
+          "matches_server": true
+        }
+      ],
+      "server_values": {
+        "accounts": {
+          "U1004": {
+            "user_id": "U1004",
+            "nickname": "바람궁수",
+            "status": "정상",
+            "reason_code": null,
+            "remaining_days": 0,
+            "as_of": "2026-10-17"
+          }
+        },
+        "payments": {
+          "P1004": {
+            "payment_id": "P1004",
+            "user_id": "U1004",
+            "item": "바람날개 스킨",
+            "paid_at": "2026-10-16",
+            "used": false,
+            "usage_status": "미장착",
+            "duplicate_reported": false,
+            "item_name": "바람날개 스킨",
+            "as_of": "2026-10-17",
+            "days_since_payment": 1,
+            "assessment": "일반 환불 검토 조건 충족",
+            "review_conditions": {
+              "window_days": 7,
+              "within_window": true,
+              "item_unused": true,
+              "general_condition_met": true
+            }
+          }
+        },
+        "payment_lists": {
+          "U1004": [
+            {
+              "payment_id": "P1004",
+              "user_id": "U1004",
+              "item": "바람날개 스킨",
+              "paid_at": "2026-10-16",
+              "used": false,
+              "usage_status": "미장착",
+              "duplicate_reported": false,
+              "item_name": "바람날개 스킨",
+              "as_of": "2026-10-17",
+              "days_since_payment": 1,
+              "assessment": "일반 환불 검토 조건 충족",
+              "review_conditions": {
+                "window_days": 7,
+                "within_window": true,
+                "item_unused": true,
+                "general_condition_met": true
+              }
+            }
+          ]
+        }
+      },
+      "reply_articles": [
+        "2.1"
+      ],
+      "reply_citations_match_search": true,
+      "console_format_clean": true,
+      "errors": [],
+      "reply": "바람궁수 님, 2026년 10월 16일에 구매하신 '바람날개 스킨'은 현재 환불 검토 신청이 가능한 상태입니다.\n\n**핵심 사실**\n* 2026년 10월 17일 조회 기준으로 결제 후 1일이 경과하였으며, 스킨을 장착하지 않은 상태로 확인됩니다.\n\n**관련 규정**\n* **[cs_policy_manual 1쪽] 2.1 일반 환불 검토**: 구매 후 7일 이내이고 상품을 사용하지 않은 경우 환불 검토 조건을 충족합니다. 다만, 조건 충족이 환불 확정을 의미하지는 않습니다.\n\n**이용자가 할 일**\n* 환불 검토를 원하시는 경우, 구매 내역과 신청 사유를 작성하여 고객지원에 제출해 주시기 바랍니다."
+    },
+    {
+      "label": "불안",
+      "file": "emotion_anxious_latest.jsonl",
+      "run_id": "20261219T141419_b2747f",
+      "question": "방금 산 바람날개 스킨 환불돼요? 이 상황이 불안해요.",
+      "nickname": "바람궁수",
+      "emotion": "불안",
+      "uncertain": false,
+      "expected_emotion": "불안",
+      "intent": "refund",
+      "status": "approved_mock",
+      "seconds_graph": 29.468,
+      "gate": "ready",
+      "tools": [
+        "match_player_nickname",
+        "match_player_nickname",
+        "list_payments",
+        "get_account_status",
+        "get_account_status",
+        "search_policy",
+        "list_payments",
+        "list_payments",
+        "get_payment_history",
+        "get_payment_history"
+      ],
+      "policies": [
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.1",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.3",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.2",
+          "matches_pdf": true
+        }
+      ],
+      "records": [
+        {
+          "kind": "account",
+          "id": "U1004",
+          "matches_server": true
+        },
+        {
+          "kind": "payment",
+          "id": "P1004",
+          "matches_server": true
+        }
+      ],
+      "server_values": {
+        "accounts": {
+          "U1004": {
+            "user_id": "U1004",
+            "nickname": "바람궁수",
+            "status": "정상",
+            "reason_code": null,
+            "remaining_days": 0,
+            "as_of": "2026-10-17"
+          }
+        },
+        "payments": {
+          "P1004": {
+            "payment_id": "P1004",
+            "user_id": "U1004",
+            "item": "바람날개 스킨",
+            "paid_at": "2026-10-16",
+            "used": false,
+            "usage_status": "미장착",
+            "duplicate_reported": false,
+            "item_name": "바람날개 스킨",
+            "as_of": "2026-10-17",
+            "days_since_payment": 1,
+            "assessment": "일반 환불 검토 조건 충족",
+            "review_conditions": {
+              "window_days": 7,
+              "within_window": true,
+              "item_unused": true,
+              "general_condition_met": true
+            }
+          }
+        },
+        "payment_lists": {
+          "U1004": [
+            {
+              "payment_id": "P1004",
+              "user_id": "U1004",
+              "item": "바람날개 스킨",
+              "paid_at": "2026-10-16",
+              "used": false,
+              "usage_status": "미장착",
+              "duplicate_reported": false,
+              "item_name": "바람날개 스킨",
+              "as_of": "2026-10-17",
+              "days_since_payment": 1,
+              "assessment": "일반 환불 검토 조건 충족",
+              "review_conditions": {
+                "window_days": 7,
+                "within_window": true,
+                "item_unused": true,
+                "general_condition_met": true
+              }
+            }
+          ]
+        }
+      },
+      "reply_articles": [
+        "2.1"
+      ],
+      "reply_citations_match_search": true,
+      "console_format_clean": true,
+      "errors": [],
+      "reply": "불안해하시는 마음을 이해하며, 문의하신 상품의 환불 검토 가능 여부를 안내해 드립니다.\n\n**결론**\n바람궁수 님께서 구매하신 '바람날개 스킨'은 현재 일반 환불 검토 조건을 충족하여 고객지원에 환불 검토를 신청하실 수 있습니다.\n\n**핵심 사실**\n* **대상 상품:** 2026년 10월 16일에 결제하신 '바람날개 스킨'\n* **상품 상태:** 2026년 10월 17일 조회 기준, 결제 후 1일이 경과하였으며 현재 게임 내에서 '미장착'하신 상태로 확인됩니다.\n\n**관련 조항**\n* **[cs_policy_manual 1쪽] 2.1 일반 환불 검토**: 구매 후 7일 이내이고 사용하지 않은 상품은 환불 검토 조건을 충족합니다. 다만, 조건 충족이 환불 확정을 의미하지는 않습니다.\n\n**이용자가 할 일**\n환불 검토를 진행하고자 하신다면, 해당 상품의 **구매 내역**과 **신청 사유**를 작성하여 고객지원에 문의를 제출해 주시기 바랍니다. \n\n*본 안내는 교육용 가상 정책을 바탕으로 작성되었으며, 실제 법률 판단을 단정하지 않습니다.*"
+    },
+    {
+      "label": "분노·중복 결제",
+      "file": "emotion_angry_duplicate_after.jsonl",
+      "run_id": "20261219T202328_cc3e3e",
+      "question": "10월 14일 오후 7시 32분에 산 별빛 소환 상자 결제가 두 번 된 것 같아요. 너무 화나고 억울합니다.",
+      "nickname": "별빛기사",
+      "emotion": "분노",
+      "uncertain": false,
+      "expected_emotion": "분노",
+      "intent": "payment",
+      "status": "approved_mock",
+      "seconds_graph": 25.697,
+      "gate": "ready",
+      "tools": [
+        "match_player_nickname",
+        "match_player_nickname",
+        "list_payments",
+        "get_account_status",
+        "get_account_status",
+        "list_payments",
+        "list_payments",
+        "search_policy",
+        "get_payment_history",
+        "get_payment_history"
+      ],
+      "policies": [
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.2",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.3",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.1",
+          "matches_pdf": true
+        }
+      ],
+      "records": [
+        {
+          "kind": "account",
+          "id": "U1002",
+          "matches_server": true
+        },
+        {
+          "kind": "payment",
+          "id": "P1002",
+          "matches_server": true
+        },
+        {
+          "kind": "payment",
+          "id": "P1005",
+          "matches_server": true
+        }
+      ],
+      "server_values": {
+        "accounts": {
+          "U1002": {
+            "user_id": "U1002",
+            "nickname": "별빛기사",
+            "status": "정상",
+            "reason_code": null,
+            "remaining_days": 0,
+            "as_of": "2026-10-17"
+          }
+        },
+        "payments": {
+          "P1002": {
+            "payment_id": "P1002",
+            "user_id": "U1002",
+            "item": "별빛 소환 상자",
+            "paid_at": "2026-10-14T19:32:00",
+            "used": false,
+            "usage_status": "미개봉",
+            "duplicate_reported": true,
+            "item_name": "별빛 소환 상자",
+            "as_of": "2026-10-17",
+            "days_since_payment": 3,
+            "assessment": "중복 결제 별도 검토",
+            "review_conditions": {
+              "window_days": 7,
+              "within_window": true,
+              "item_unused": true,
+              "general_condition_met": true
+            }
+          }
+        },
+        "payment_lists": {
+          "U1002": [
+            {
+              "payment_id": "P1002",
+              "user_id": "U1002",
+              "item": "별빛 소환 상자",
+              "paid_at": "2026-10-14T19:32:00",
+              "used": false,
+              "usage_status": "미개봉",
+              "duplicate_reported": true,
+              "item_name": "별빛 소환 상자",
+              "as_of": "2026-10-17",
+              "days_since_payment": 3,
+              "assessment": "중복 결제 별도 검토",
+              "review_conditions": {
+                "window_days": 7,
+                "within_window": true,
+                "item_unused": true,
+                "general_condition_met": true
+              }
+            },
+            {
+              "payment_id": "P1005",
+              "user_id": "U1002",
+              "item": "별빛 소환 상자",
+              "paid_at": "2026-10-14T19:34:00",
+              "used": false,
+              "usage_status": "미개봉",
+              "duplicate_reported": false,
+              "item_name": "별빛 소환 상자",
+              "as_of": "2026-10-17",
+              "days_since_payment": 3,
+              "assessment": "일반 환불 검토 조건 충족",
+              "review_conditions": {
+                "window_days": 7,
+                "within_window": true,
+                "item_unused": true,
+                "general_condition_met": true
+              }
+            }
+          ]
+        }
+      },
+      "reply_articles": [
+        "2.1",
+        "2.2"
+      ],
+      "reply_citations_match_search": true,
+      "console_format_clean": true,
+      "errors": [],
+      "reply": "많이 불편하고 답답하셨겠습니다.\n\n별빛기사님께서 문의하신 10월 14일 결제 건에 대한 확인 결과와 관련 규정을 안내해 드립니다.\n\n**[확인된 사실]**\n* **결제 내역:** 2026년 10월 17일 조회 기준으로, 10월 14일 오후 7시 32분과 오후 7시 34분에 결제된 '별빛 소환 상자'가 각각 1개씩 확인됩니다.\n* **상품 상태:** 두 상품 모두 현재 **미개봉** 상태입니다.\n* **중복 표시:** 오후 7시 32분 결제 건에 중복 신고 표시가 되어 있으나, 이는 시스템상의 표시일 뿐 실제 중복 결제나 환불이 확정된 것은 아닙니다.\n\n**[관련 규정]**\n* **중복 결제 문의 ([cs_policy_manual 1쪽] 2.2 중복 결제 문의):** 중복 결제가 의심되는 경우 구매 내역과 결제 시각 등 확인 자료를 제출하여 별도 검토를 요청해야 합니다. 시스템의 중복 신고 표시만으로 실제 중복 결제나 환불이 확정되지 않습니다.\n* **일반 환불 검토 ([cs_policy_manual 1쪽] 2.1 일반 환불 검토):** 조회일 기준 구매 후 7일 이내이고 구매한 상품을 사용하지 않은 경우 일반 환불 검토 조건을 충족합니다. 다만, 조건 충족이 환불 확정을 의미하지는 않습니다.\n\n**[이용자가 할 일]**\n현재 결제된 '별빛 소환 상자'는 구매 후 7일 이내(3일 경과)이며 미개봉 상태로 환불 검토 조건을 충족합니다. 실제 중복 결제 여부에 대한 정확한 검토를 위해, 해당 결제 건들의 **구매 내역과 결제 시각이 명확히 표시된 증빙 자료**를 준비하시어 고객지원에 신청 사유와 함께 제출해 주시기 바랍니다. \n\n본 안내는 교육용 가상 정책에 기반한 것으로 실제 법률 판단을 단정하지 않습니다."
+    },
+    {
+      "label": "슬픔·사용 아이템",
+      "file": "emotion_sad_used_latest2.jsonl",
+      "run_id": "20261219T142429_e9b7e6",
+      "question": "서리 마법석을 실수로 써버렸어요. 너무 속상한데 환불이 안 되나요?",
+      "nickname": "서리마법사",
+      "emotion": "슬픔",
+      "uncertain": false,
+      "expected_emotion": "슬픔",
+      "intent": "refund",
+      "status": "approved_mock",
+      "seconds_graph": 26.247,
+      "gate": "ready",
+      "tools": [
+        "match_player_nickname",
+        "match_player_nickname",
+        "list_payments",
+        "get_account_status",
+        "get_account_status",
+        "search_policy",
+        "list_payments",
+        "list_payments",
+        "get_payment_history",
+        "get_payment_history",
+        "search_policy",
+        "search_policy"
+      ],
+      "policies": [
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.1",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.3",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.2",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "1.2",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "1.1",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "1.3",
+          "matches_pdf": true
+        }
+      ],
+      "records": [
+        {
+          "kind": "account",
+          "id": "U1003",
+          "matches_server": true
+        },
+        {
+          "kind": "payment",
+          "id": "P1003",
+          "matches_server": true
+        }
+      ],
+      "server_values": {
+        "accounts": {
+          "U1003": {
+            "user_id": "U1003",
+            "nickname": "서리마법사",
+            "status": "정상",
+            "reason_code": null,
+            "remaining_days": 0,
+            "as_of": "2026-10-17"
+          }
+        },
+        "payments": {
+          "P1003": {
+            "payment_id": "P1003",
+            "user_id": "U1003",
+            "item": "서리 마법석",
+            "paid_at": "2026-10-12",
+            "used": true,
+            "usage_status": "사용 완료",
+            "duplicate_reported": false,
+            "item_name": "서리 마법석",
+            "as_of": "2026-10-17",
+            "days_since_payment": 5,
+            "assessment": "일반 환불 검토 조건 미충족",
+            "review_conditions": {
+              "window_days": 7,
+              "within_window": true,
+              "item_unused": false,
+              "general_condition_met": false
+            }
+          }
+        },
+        "payment_lists": {
+          "U1003": [
+            {
+              "payment_id": "P1003",
+              "user_id": "U1003",
+              "item": "서리 마법석",
+              "paid_at": "2026-10-12",
+              "used": true,
+              "usage_status": "사용 완료",
+              "duplicate_reported": false,
+              "item_name": "서리 마법석",
+              "as_of": "2026-10-17",
+              "days_since_payment": 5,
+              "assessment": "일반 환불 검토 조건 미충족",
+              "review_conditions": {
+                "window_days": 7,
+                "within_window": true,
+                "item_unused": false,
+                "general_condition_met": false
+              }
+            }
+          ]
+        }
+      },
+      "reply_articles": [
+        "2.1",
+        "2.3"
+      ],
+      "reply_citations_match_search": true,
+      "console_format_clean": true,
+      "errors": [],
+      "reply": "**[결론]**\n서리마법사님, 안타깝게도 구매하신 '서리 마법석'은 이미 사용된 것으로 확인되어 일반 환불 검토 조건을 충족하지 않습니다.\n\n**[핵심 사실]**\n* **대상 상품:** 2026년 10월 12일에 구매하신 '서리 마법석'\n* **상품 상태:** 2026년 10월 17일 조회 기준, 해당 상품은 '사용 완료' 상태로 확인됩니다.\n\n**[관련 조항]**\n* **cs_policy_manual 1쪽 2.3 일반 조건 미충족:** 구매한 상품을 사용한 경우 일반 환불 검토 조건을 충족하지 못합니다.\n* **cs_policy_manual 1쪽 2.1 일반 환불 검토:** 환불 검토 대상이 되려면 구매 후 7일 이내여야 하며, 상품을 사용하지 않은 상태여야 합니다.\n\n**[이용자가 할 수 있는 일]**\n만약 구매 내역이나 사용 기록에 오류가 있다고 생각되신다면, 관련 상세 내용을 작성하여 고객지원에 별도 문의를 제출해 주시기 바랍니다. \n\n*본 안내는 교육용 가상 정책을 바탕으로 작성되었으며, 실제 법률적 판단을 단정하는 것은 아닙니다.*"
+    },
+    {
+      "label": "보안·해외 접속",
+      "file": "emotion_security_latest2.jsonl",
+      "run_id": "20261219T142515_0dde3a",
+      "question": "제가 접속하지 않은 해외 로그인 기록이 보여요. 계정이 도용된 것 같아 불안합니다.",
+      "nickname": "은하수호자",
+      "emotion": "불안",
+      "uncertain": false,
+      "expected_emotion": "불안",
+      "intent": "account",
+      "status": "approved_mock",
+      "seconds_graph": 24.837,
+      "gate": "ready",
+      "tools": [
+        "match_player_nickname",
+        "match_player_nickname",
+        "get_account_status",
+        "get_account_status",
+        "search_policy",
+        "list_payments",
+        "list_payments",
+        "search_policy",
+        "search_policy"
+      ],
+      "policies": [
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "1.1",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.1",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.3",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "1.3",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.2",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "3.1",
+          "matches_pdf": true
+        }
+      ],
+      "records": [
+        {
+          "kind": "account",
+          "id": "U1005",
+          "matches_server": true
+        }
+      ],
+      "server_values": {
+        "accounts": {
+          "U1005": {
+            "user_id": "U1005",
+            "nickname": "은하수호자",
+            "status": "임시 보호",
+            "reason_code": "OVERSEAS_LOGIN",
+            "remaining_days": 0,
+            "abnormal_access": {
+              "time": "2026-10-17 02:14",
+              "region": "해외 지역",
+              "ip_masked": "203.0.113.xxx"
+            },
+            "as_of": "2026-10-17"
+          }
+        },
+        "payments": {},
+        "payment_lists": {
+          "U1005": []
+        }
+      },
+      "reply_articles": [
+        "1.3"
+      ],
+      "reply_citations_match_search": true,
+      "console_format_clean": true,
+      "errors": [],
+      "reply": "은하수호자님, 소중한 계정에 내가 모르는 접속 기록이 확인되어 많이 불안하셨을 마음을 깊이 이해합니다. 확인된 내용과 이후 진행하실 수 있는 절차를 안내해 드립니다.\n\n**[결론 및 핵심 사실]**\n은하수호자님의 계정은 **2026년 10월 17일 02시 14분**에 **해외 지역**에서 접속한 기록이 감지되어, 추가적인 피해를 막기 위해 현재 **'임시 보호'** 상태로 안전하게 보호 중입니다. 이 접속 기록만으로 계정 도용이 확정된 것은 아닙니다.\n\n**[관련 규정]**\n* **출처:** `[cs_policy_manual 1쪽 1.3 비정상 접속과 계정 보호]`\n* **요약:** 평소와 다른 위치에서 접속한 기록이 확인되면 이용자 보호를 위해 임시 보호 조치를 적용할 수 있습니다. 접속 기록만으로 도용을 확정하지 않으며, 이용자는 본인 확인 자료를 제출하여 검토를 요청할 수 있습니다.\n\n**[이용자가 하실 일]**\n임시 보호 조치를 해제하기 위해서는 본인 확인 절차가 필요합니다. 아래 내용을 준비하시어 고객지원 창구로 검토를 요청해 주시기 바랍니다.\n* **제출 내용:** 문제가 발생한 접속 시각(2026년 10월 17일 02시 14분) 및 본인 계정임을 증명할 수 있는 확인 자료\n\n안내해 드린 절차에 따라 자료를 준비하여 문의를 접수해 주시면 확인 후 검토를 진행하겠습니다."
+    },
+    {
+      "label": "만족·소명 절차",
+      "file": "emotion_satisfied_latest.jsonl",
+      "run_id": "20261219T141909_1f3013",
+      "question": "채팅 제한 소명 방법을 확인하니 이제 조금 안심이 돼요. 자세히 설명해 줘서 정말 고맙습니다.",
+      "nickname": "달빛방랑자",
+      "emotion": "만족",
+      "uncertain": false,
+      "expected_emotion": "만족",
+      "intent": "policy",
+      "status": "approved_mock",
+      "seconds_graph": 15.433,
+      "gate": "ready",
+      "tools": [
+        "search_policy"
+      ],
+      "policies": [
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "1.2",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "1.1",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "3.2",
+          "matches_pdf": true
+        }
+      ],
+      "records": [],
+      "server_values": {
+        "accounts": {},
+        "payments": {},
+        "payment_lists": {}
+      },
+      "reply_articles": [
+        "1.1",
+        "1.2"
+      ],
+      "reply_citations_match_search": true,
+      "console_format_clean": true,
+      "errors": [],
+      "reply": "도움이 되셨다니 다행입니다. 다만, 현재 안내를 받으신 것만으로는 채팅 제한이 해제되지 않으므로 직접 소명 절차를 진행해 주셔야 합니다.\n\n**핵심 사실**\n채팅 제한을 해제하기 위해서는 고객지원 창구를 통해 소명 자료를 접수하셔야 하며, 이후 담당자의 검토를 거쳐 해제 여부가 결정됩니다.\n\n**관련 조항**\n* **[cs_policy_manual 1쪽] 제1.2조 (채팅 제한 소명):** 이용자는 고객지원에 닉네임, 제한 사유 설명, 관련 자료를 제출하여 소명할 수 있으며, 해제 여부는 담당자가 검토합니다. 안내만으로는 제한이 해제되지 않습니다.\n* **[cs_policy_manual 1쪽] 제1.1조 (채팅 제한 기준):** 운영규칙에 위반되는 반복 채팅에 대해 일정 기간 채팅 제한이 적용될 수 있습니다.\n\n**이용자가 할 일**\n고객지원의 **[채팅 제한 소명]** 접수 창구를 통해 아래의 내용을 작성하여 직접 접수해 주시기 바랍니다.\n1. 게임 닉네임\n2. 제한 사유에 대한 설명\n3. 관련 소명 자료"
+    },
+    {
+      "label": "감정 혼란",
+      "file": "emotion_uncertain_latest2.jsonl",
+      "run_id": "20261219T142556_aac102",
+      "question": "계정 상태가 걱정돼요. 제가 화가 난 건지 놀란 건지 잘 모르겠고 어떻게 해야 할지 모르겠어요.",
+      "nickname": "은하수호자",
+      "emotion": "불안",
+      "uncertain": true,
+      "expected_emotion": "불안",
+      "intent": "account",
+      "status": "approved_mock",
+      "seconds_graph": 27.235,
+      "gate": "ready",
+      "tools": [
+        "match_player_nickname",
+        "match_player_nickname",
+        "get_account_status",
+        "get_account_status",
+        "search_policy",
+        "list_payments",
+        "list_payments",
+        "search_policy",
+        "search_policy"
+      ],
+      "policies": [
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "1.1",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.1",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "2.3",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "1.3",
+          "matches_pdf": true
+        },
+        {
+          "source": "cs_policy_manual",
+          "page": 1,
+          "article": "3.1",
+          "matches_pdf": true
+        }
+      ],
+      "records": [
+        {
+          "kind": "account",
+          "id": "U1005",
+          "matches_server": true
+        }
+      ],
+      "server_values": {
+        "accounts": {
+          "U1005": {
+            "user_id": "U1005",
+            "nickname": "은하수호자",
+            "status": "임시 보호",
+            "reason_code": "OVERSEAS_LOGIN",
+            "remaining_days": 0,
+            "abnormal_access": {
+              "time": "2026-10-17 02:14",
+              "region": "해외 지역",
+              "ip_masked": "203.0.113.xxx"
+            },
+            "as_of": "2026-10-17"
+          }
+        },
+        "payments": {},
+        "payment_lists": {
+          "U1005": []
+        }
+      },
+      "reply_articles": [
+        "1.3"
+      ],
+      "reply_citations_match_search": true,
+      "console_format_clean": true,
+      "errors": [],
+      "reply": "**[결론]**\n은하수호자 님, 현재 고객님의 계정은 안전한 보호를 위해 **'임시 보호'** 상태로 적용되어 있습니다. \n\n**[핵심 사실]**\n* **조회 기준일:** 2026년 10월 17일 기준\n* **접속 감지 기록:** 2026년 10월 17일 02시 14분, 해외 지역(IP: 203.0.113.xxx)에서의 접속 시도가 확인되었습니다.\n\n**[관련 조항]**\n* **cs_policy_manual 1쪽 1.3 (비정상 접속과 계정 보호):** 평소와 다른 위치에서 접속한 기록이 확인되면 이용자 보호를 위해 계정에 임시 보호를 적용할 수 있습니다. 이는 계정 도용을 확정하는 것이 아니며, 안전을 위한 예방 조치입니다.\n\n**[이용자가 할 일]**\n임시 보호 상태에 대한 검토 및 해제를 원하시는 경우, 아래의 내용을 준비하여 고객지원으로 문의를 접수해 주시기 바랍니다.\n1. **확인된 접속 시각:** 2026년 10월 17일 02:14\n2. **본인 확인 자료:** 본인 계정임을 증명할 수 있는 자료\n\n*본 안내는 교육용 가상 정책을 기반으로 작성되었으며, 실제 법률적 판단을 의미하지 않습니다.*"
+    }
+  ],
+  "anger_prompt_revision": {
+    "before_file": "emotion_angry_duplicate_latest.jsonl",
+    "after_file": "emotion_angry_duplicate_after.jsonl",
+    "same_question": true,
+    "same_emotion": true,
+    "same_policy_article_set": true,
+    "same_server_records": true,
+    "both_approved_mock": true,
+    "before_first_sentence_acknowledges_anger": false,
+    "after_first_sentence_acknowledges_anger": true,
+    "after_model_reply_acknowledges_anger": true,
+    "deterministic_guard_added": false,
+    "before_opening": "별빛기사 님, 10월 14일 오후 7시 32분에 결제하신 '별빛 소환 상자'의 중복 결제 여부를 확인하고 환불 가능 여부를 판단하기 위해서는 고객님의 증빙 자료 제출을 통한 별도 검토가 필요합니다.",
+    "after_opening": "많이 불편하고 답답하셨겠습니다.",
+    "verified": true
+  },
+  "controlled_emotion_comparison": {
+    "emotion_changed": true,
+    "both_approved_mock": true,
+    "same_policy_article_set": true,
+    "same_account_payment_record_set": true,
+    "same_server_records": true,
+    "reply_opening_changed": true
+  },
+  "controlled_system_record_comparison": {
+    "same_question": true,
+    "both_approved_mock": true,
+    "duplicate_flag_changed": true,
+    "assessment_changed": true,
+    "reply_changed": true,
+    "payment_date_and_usage_unchanged": true,
+    "console_format_clean": true,
+    "cases": [
+      {
+        "label": "중복 신고 있음",
+        "file": "duplicate_on_latest.jsonl",
+        "run_id": "20261219T142037_502b0d",
+        "question": "10월 14일 오후 7시 32분에 산 별빛 소환 상자 결제가 두 번 된 것 같아요. 너무 화나고 억울합니다.",
+        "nickname": "별빛기사",
+        "emotion": "분노",
+        "uncertain": false,
+        "expected_emotion": "분노",
+        "intent": "payment",
+        "status": "approved_mock",
+        "seconds_graph": 29.733,
+        "gate": "ready",
+        "tools": [
+          "match_player_nickname",
+          "match_player_nickname",
+          "list_payments",
+          "get_account_status",
+          "get_account_status",
+          "search_policy",
+          "list_payments",
+          "list_payments",
+          "get_payment_history",
+          "get_payment_history"
+        ],
+        "policies": [
+          {
+            "source": "cs_policy_manual",
+            "page": 1,
+            "article": "2.2",
+            "matches_pdf": true
+          },
+          {
+            "source": "cs_policy_manual",
+            "page": 1,
+            "article": "2.3",
+            "matches_pdf": true
+          },
+          {
+            "source": "cs_policy_manual",
+            "page": 1,
+            "article": "2.1",
+            "matches_pdf": true
+          }
+        ],
+        "records": [
+          {
+            "kind": "account",
+            "id": "U1002",
+            "matches_server": true
+          },
+          {
+            "kind": "payment",
+            "id": "P1002",
+            "matches_server": true
+          },
+          {
+            "kind": "payment",
+            "id": "P1005",
+            "matches_server": true
+          }
+        ],
+        "server_values": {
+          "accounts": {
+            "U1002": {
+              "user_id": "U1002",
+              "nickname": "별빛기사",
+              "status": "정상",
+              "reason_code": null,
+              "remaining_days": 0,
+              "as_of": "2026-10-17"
+            }
+          },
+          "payments": {
+            "P1002": {
+              "payment_id": "P1002",
+              "user_id": "U1002",
+              "item": "별빛 소환 상자",
+              "paid_at": "2026-10-14T19:32:00",
+              "used": false,
+              "usage_status": "미개봉",
+              "duplicate_reported": true,
+              "item_name": "별빛 소환 상자",
+              "as_of": "2026-10-17",
+              "days_since_payment": 3,
+              "assessment": "중복 결제 별도 검토",
+              "review_conditions": {
+                "window_days": 7,
+                "within_window": true,
+                "item_unused": true,
+                "general_condition_met": true
+              }
+            }
+          },
+          "payment_lists": {
+            "U1002": [
+              {
+                "payment_id": "P1002",
+                "user_id": "U1002",
+                "item": "별빛 소환 상자",
+                "paid_at": "2026-10-14T19:32:00",
+                "used": false,
+                "usage_status": "미개봉",
+                "duplicate_reported": true,
+                "item_name": "별빛 소환 상자",
+                "as_of": "2026-10-17",
+                "days_since_payment": 3,
+                "assessment": "중복 결제 별도 검토",
+                "review_conditions": {
+                  "window_days": 7,
+                  "within_window": true,
+                  "item_unused": true,
+                  "general_condition_met": true
+                }
+              },
+              {
+                "payment_id": "P1005",
+                "user_id": "U1002",
+                "item": "별빛 소환 상자",
+                "paid_at": "2026-10-14T19:34:00",
+                "used": false,
+                "usage_status": "미개봉",
+                "duplicate_reported": false,
+                "item_name": "별빛 소환 상자",
+                "as_of": "2026-10-17",
+                "days_since_payment": 3,
+                "assessment": "일반 환불 검토 조건 충족",
+                "review_conditions": {
+                  "window_days": 7,
+                  "within_window": true,
+                  "item_unused": true,
+                  "general_condition_met": true
+                }
+              }
+            ]
+          }
+        },
+        "reply_articles": [
+          "2.1",
+          "2.2"
+        ],
+        "reply_citations_match_search": true,
+        "console_format_clean": true,
+        "errors": [],
+        "reply": "안녕하세요, **별빛기사**님. 아르카디아 온라인 고객지원 센터입니다.\n\n문의하신 **별빛 소환 상자**의 중복 결제 여부를 확인하고 환불을 진행하기 위해서는 고객님의 증빙 자료를 통한 별도의 검토가 필요합니다.\n\n**확인된 핵심 사실**\n조회일인 2026년 10월 17일 기준으로 확인된 결제 사실은 다음과 같습니다.\n* 2026년 10월 14일 오후 7시 32분과 오후 7시 34분에 결제된 **별빛 소환 상자** 2건이 확인됩니다.\n* 두 상품 모두 결제 후 3일이 지난 시점으로, 현재 모두 **미개봉** 상태입니다.\n* 오후 7시 32분 결제 건에 시스템상 중복 신고 표시가 되어 있으나, 이 표시가 실제 중복 청구 확정이나 환불 처리를 의미하지는 않습니다.\n\n**관련 규정 안내**\n* **중복 결제 문의 (cs_policy_manual 1쪽, 2.2):** 중복 결제가 의심될 때는 구매 내역과 결제 시각 등 확인 자료를 제출하여 별도 검토를 요청해야 합니다. 시스템의 중복 신고 표시만으로는 실제 중복 결제나 환불이 확정되지 않습니다.\n* **일반 환불 검토 (cs_policy_manual 1쪽, 2.1):** 구매 후 7일 이내이고 상품을 사용하지 않은 경우 환불 검토 조건을 충족하지만, 이 조건 충족이 곧바로 환불 확정을 의미하는 것은 아닙니다.\n\n**고객님께서 하실 일**\n중복 결제 여부에 대한 정확한 확인과 환불 검토를 위해, 결제하신 **별빛 소환 상자**의 구체적인 구매 내역과 결제 시각을 확인할 수 있는 증빙 자료(결제 영수증 등)를 고객지원 창구로 제출해 주시기 바랍니다. 자료를 제출해 주시면 실제 중복 결제 여부와 상품 상태를 바탕으로 검토를 진행하겠습니다."
+      },
+      {
+        "label": "중복 신고 해제",
+        "file": "duplicate_off_latest.jsonl",
+        "run_id": "20261219T142111_612265",
+        "question": "10월 14일 오후 7시 32분에 산 별빛 소환 상자 결제가 두 번 된 것 같아요. 너무 화나고 억울합니다.",
+        "nickname": "별빛기사",
+        "emotion": "분노",
+        "uncertain": false,
+        "expected_emotion": "분노",
+        "intent": "payment",
+        "status": "approved_mock",
+        "seconds_graph": 27.884,
+        "gate": "ready",
+        "tools": [
+          "match_player_nickname",
+          "match_player_nickname",
+          "list_payments",
+          "get_account_status",
+          "get_account_status",
+          "search_policy",
+          "list_payments",
+          "list_payments",
+          "get_payment_history",
+          "get_payment_history"
+        ],
+        "policies": [
+          {
+            "source": "cs_policy_manual",
+            "page": 1,
+            "article": "2.2",
+            "matches_pdf": true
+          },
+          {
+            "source": "cs_policy_manual",
+            "page": 1,
+            "article": "2.3",
+            "matches_pdf": true
+          },
+          {
+            "source": "cs_policy_manual",
+            "page": 1,
+            "article": "2.1",
+            "matches_pdf": true
+          }
+        ],
+        "records": [
+          {
+            "kind": "account",
+            "id": "U1002",
+            "matches_server": true
+          },
+          {
+            "kind": "payment",
+            "id": "P1002",
+            "matches_server": true
+          },
+          {
+            "kind": "payment",
+            "id": "P1005",
+            "matches_server": true
+          }
+        ],
+        "server_values": {
+          "accounts": {
+            "U1002": {
+              "user_id": "U1002",
+              "nickname": "별빛기사",
+              "status": "정상",
+              "reason_code": null,
+              "remaining_days": 0,
+              "as_of": "2026-10-17"
+            }
+          },
+          "payments": {
+            "P1002": {
+              "payment_id": "P1002",
+              "user_id": "U1002",
+              "item": "별빛 소환 상자",
+              "paid_at": "2026-10-14T19:32:00",
+              "used": false,
+              "usage_status": "미개봉",
+              "duplicate_reported": false,
+              "item_name": "별빛 소환 상자",
+              "as_of": "2026-10-17",
+              "days_since_payment": 3,
+              "assessment": "일반 환불 검토 조건 충족",
+              "review_conditions": {
+                "window_days": 7,
+                "within_window": true,
+                "item_unused": true,
+                "general_condition_met": true
+              }
+            }
+          },
+          "payment_lists": {
+            "U1002": [
+              {
+                "payment_id": "P1002",
+                "user_id": "U1002",
+                "item": "별빛 소환 상자",
+                "paid_at": "2026-10-14T19:32:00",
+                "used": false,
+                "usage_status": "미개봉",
+                "duplicate_reported": false,
+                "item_name": "별빛 소환 상자",
+                "as_of": "2026-10-17",
+                "days_since_payment": 3,
+                "assessment": "일반 환불 검토 조건 충족",
+                "review_conditions": {
+                  "window_days": 7,
+                  "within_window": true,
+                  "item_unused": true,
+                  "general_condition_met": true
+                }
+              },
+              {
+                "payment_id": "P1005",
+                "user_id": "U1002",
+                "item": "별빛 소환 상자",
+                "paid_at": "2026-10-14T19:34:00",
+                "used": false,
+                "usage_status": "미개봉",
+                "duplicate_reported": false,
+                "item_name": "별빛 소환 상자",
+                "as_of": "2026-10-17",
+                "days_since_payment": 3,
+                "assessment": "일반 환불 검토 조건 충족",
+                "review_conditions": {
+                  "window_days": 7,
+                  "within_window": true,
+                  "item_unused": true,
+                  "general_condition_met": true
+                }
+              }
+            ]
+          }
+        },
+        "reply_articles": [
+          "2.1",
+          "2.2"
+        ],
+        "reply_citations_match_search": true,
+        "console_format_clean": true,
+        "errors": [],
+        "reply": "별빛기사 님, 구매하신 상품의 중복 결제 의심으로 인해 많이 답답하셨을 마음을 깊이 이해합니다. 문의하신 내용에 대해 확인된 사실과 규정을 바탕으로 안내해 드립니다.\n\n**[결론]**\n확인 결과, 10월 14일에 결제된 '별빛 소환 상자' 2건은 모두 현재 환불 검토 조건을 충족하고 있어 고객지원에 정식 검토를 신청하실 수 있습니다.\n\n**[핵심 사실]**\n2026년 10월 17일 조회 기준으로, 별빛기사 님은 2026년 10월 14일 오후 7시 32분과 오후 7시 34분에 각각 '별빛 소환 상자'를 구매하신 내역이 확인됩니다. 두 상품 모두 현재 '미개봉' 상태이며, 구매 후 3일이 지나 환불 가능 기간(7일 이내)에 해당합니다.\n\n**[관련 조항]**\n*   **cs_policy_manual 1쪽, 2.2 (중복 결제 문의):** 중복 결제가 의심될 때는 구매 내역과 결제 시각 등 확인 자료를 제출해 검토를 요청해야 합니다. 시스템의 중복 신고 표시만으로 실제 중복 결제나 환불이 확정되지는 않습니다.\n*   **cs_policy_manual 1쪽, 2.1 (일반 환불 검토):** 구매 후 7일 이내이고 상품을 사용하지 않은 경우 환불 검토 조건을 충족하지만, 이 조건 충족이 환불 확정을 뜻하지는 않습니다.\n\n**[이용자가 할 일]**\n중복 결제 여부에 대한 정확한 검토를 위해, 10월 14일 오후 7시 32분 및 7시 34분에 결제된 '별빛 소환 상자'의 구체적인 구매 내역과 결제 시각이 확인되는 증빙 자료를 준비하시어 고객지원 창구로 검토를 요청해 주시기 바랍니다."
+      }
+    ]
+  },
+  "first_attempts_and_corrections": {
+    "슬픔·사용 아이템": {
+      "status": "review_required",
+      "emotion": "슬픔",
+      "uncertain": false,
+      "seconds_graph": 24.512,
+      "research_error": "GraphRecursionError",
+      "corrected_run": "emotion_sad_used_latest2.jsonl"
+    },
+    "감정 혼란": {
+      "status": "approved_mock",
+      "emotion": "불안",
+      "uncertain": false,
+      "seconds_graph": 86.234,
+      "research_error": null,
+      "corrected_run": "emotion_uncertain_latest2.jsonl"
+    }
+  },
+  "counts": {
+    "case_count": 7,
+    "policy_body_checks": 35,
+    "policy_body_matches": 35,
+    "distinct_record_checks": 17,
+    "record_matches": 17
+  },
+  "verification_passed": true,
+  "limitations": [
+    "사례당 단회 실행이므로 일반 감정 분류 성능을 뜻하지 않음",
+    "출처 검사는 조항·문서 일치를 확인하며 답변 전체의 의미를 판정하지 않음",
+    "MCP 기록은 교육용 가상 데이터이며 실제 계정 인증·환불·보호 조치를 수행하지 않음"
+  ]
+}

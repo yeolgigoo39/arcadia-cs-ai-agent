@@ -12,6 +12,8 @@ arcadia_cs/
 cloud_ch9_202258036/
 review_ch9_202258036/
 starter/
-/reports/
+/reports/*
+!/reports/evidence_v10/
+!/reports/evidence_v10/**
 /프로젝트_전체_인수인계_프롬프트.md
 

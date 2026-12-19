@@ -1,0 +1,72 @@
+[
+  {
+    "case": "emotion_neutral",
+    "nickname": "바람궁수",
+    "message": "방금 산 바람날개 스킨 환불돼요?",
+    "exit_code": 0,
+    "seconds_wall": 59.161,
+    "log_saved": true,
+    "result_file": "emotion_neutral_latest.jsonl",
+    "console_file": "emotion_neutral_latest.txt"
+  },
+  {
+    "case": "emotion_anxious",
+    "nickname": "바람궁수",
+    "message": "방금 산 바람날개 스킨 환불돼요? 이 상황이 불안해요.",
+    "exit_code": 0,
+    "seconds_wall": 49.713,
+    "log_saved": true,
+    "result_file": "emotion_anxious_latest.jsonl",
+    "console_file": "emotion_anxious_latest.txt"
+  },
+  {
+    "case": "emotion_angry_duplicate",
+    "nickname": "별빛기사",
+    "message": "10월 14일 오후 7시 32분에 산 별빛 소환 상자 결제가 두 번 된 것 같아요. 너무 화나고 억울합니다.",
+    "exit_code": 0,
+    "seconds_wall": 50.114,
+    "log_saved": true,
+    "result_file": "emotion_angry_duplicate_latest.jsonl",
+    "console_file": "emotion_angry_duplicate_latest.txt"
+  },
+  {
+    "case": "emotion_sad_used",
+    "nickname": "서리마법사",
+    "message": "서리 마법석을 실수로 써버렸어요. 너무 속상한데 환불이 안 되나요?",
+    "exit_code": 0,
+    "seconds_wall": 149.936,
+    "log_saved": true,
+    "result_file": "emotion_sad_used_latest.jsonl",
+    "console_file": "emotion_sad_used_latest.txt"
+  },
+  {
+    "case": "emotion_security",
+    "nickname": "은하수호자",
+    "message": "제가 접속하지 않은 해외 로그인 기록이 보여요. 계정이 도용된 것 같아 불안합니다.",
+    "exit_code": 0,
+    "seconds_wall": 41.42,
+    "log_saved": true,
+    "result_file": "emotion_security_latest.jsonl",
+    "console_file": "emotion_security_latest.txt"
+  },
+  {
+    "case": "emotion_satisfied",
+    "nickname": "달빛방랑자",
+    "message": "채팅 제한 소명 방법을 확인하니 이제 조금 안심이 돼요. 자세히 설명해 줘서 정말 고맙습니다.",
+    "exit_code": 0,
+    "seconds_wall": 33.475,
+    "log_saved": true,
+    "result_file": "emotion_satisfied_latest.jsonl",
+    "console_file": "emotion_satisfied_latest.txt"
+  },
+  {
+    "case": "emotion_uncertain",
+    "nickname": "은하수호자",
+    "message": "계정 상태가 걱정돼요. 제가 화가 난 건지 놀란 건지 잘 모르겠고 어떻게 해야 할지 모르겠어요.",
+    "exit_code": 0,
+    "seconds_wall": 41.514,
+    "log_saved": true,
+    "result_file": "emotion_uncertain_latest.jsonl",
+    "console_file": "emotion_uncertain_latest.txt"
+  }
+]
