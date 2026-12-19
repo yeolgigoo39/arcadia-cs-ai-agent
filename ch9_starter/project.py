@@ -127,6 +127,21 @@ class Log(AsyncCallbackHandler):
         self.emit("tool_error", call_id=str(run_id), error_type=type(error).__name__)
 
 
+def ensure_anger_acknowledgment(reply, emotion, uncertain):
+    """확실한 분노 분류에서 첫 문장에 공감이 빠지면 고정 문장을 보완한다."""
+    if emotion != "분노" or uncertain:
+        return reply, False
+    first_paragraph = reply.strip().split("\n\n", 1)[0]
+    first_sentence = re.split(r"(?<=[.!?])\s+", first_paragraph, maxsplit=1)[0]
+    has_emotion = any(word in first_sentence for word in
+                      ("불편", "답답", "속상", "억울", "화가 나", "화나", "짜증"))
+    acknowledges = any(word in first_sentence for word in
+                       ("하셨", "하실", "느끼", "이해", "공감", "죄송", "그럴 만"))
+    if has_emotion and acknowledges:
+        return reply, False
+    return config.ANGER_ACKNOWLEDGMENT + "\n\n" + reply.lstrip(), True
+
+
 def build_graph(analyzer, investigate, writer, log, resolve_player=None):
     """분석·조사·작성을 인자로 받아 실제 모델 없이 흐름을 시험할 수 있음."""
     async def analyze(s):
@@ -205,13 +220,17 @@ def build_graph(analyzer, investigate, writer, log, resolve_player=None):
         if s.get("use_context") and s.get("history"):
             prompt += "\n[직전 대화 참고. 사실의 근거로 사용하지 마세요]\n" + json.dumps(s["history"][-1], ensure_ascii=False)
         try:
-            reply = await writer(prompt)
+            model_reply = await writer(prompt)
         except Exception as exc:
             log.emit("write_error", error_type=type(exc).__name__)
             return {"reply_ok": False, "status": "review_required",
                     "review_panel": s["review_panel"] + "\n안내문 작성 실패로 검토 보류",
                     "reply": "안내문 작성을 완료하지 못해 자동 안내를 중단했습니다. 고객지원에 구매 내역과 신청 사유를 전달해 담당자 확인을 요청해 주세요."}
-        log.emit("write", seconds=round(perf_counter()-start, 3), style=s["style"], reply=reply)
+        reply, anger_acknowledgment_added = ensure_anger_acknowledgment(
+            model_reply, s["emotion"], s["uncertain"])
+        log.emit("write", seconds=round(perf_counter()-start, 3), style=s["style"],
+                 model_reply=model_reply, reply=reply,
+                 anger_acknowledgment_added=anger_acknowledgment_added)
         if not check_reply_citations(reply, s["policy_refs"]):
             return {"reply_ok": False, "status": "review_required",
                     "review_panel": s["review_panel"] + "\n응답 출처 미확인으로 검토 보류",

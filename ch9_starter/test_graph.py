@@ -7,7 +7,8 @@ from langgraph.types import Command
 
 import config
 from evidence import Evidence
-from project import Log, build_graph, explicitly_uncertain_about_emotion
+from project import (Log, build_graph, ensure_anger_acknowledgment,
+                     explicitly_uncertain_about_emotion)
 
 
 class TestLog(Log):
@@ -42,7 +43,23 @@ async def main():
                     "이게 중복 결제인지 모르겠어요.", "환불이 되는지 모르겠어요. 너무 화나요."):
         assert not explicitly_uncertain_about_emotion(message), message
     tests = 0
-    for emotion, uncertain in [("중립", False), ("불안", False), ("분노", True)]:
+    guarded, added = ensure_anger_acknowledgment(
+        "환불 검토를 위해 구매 내역을 확인하겠습니다. [cs_policy_manual 1쪽] 2.1",
+        "분노", False)
+    assert added and guarded.startswith(config.ANGER_ACKNOWLEDGMENT)
+    tests += 1
+    guarded, added = ensure_anger_acknowledgment(
+        "많이 답답하셨겠습니다. 구매 내역을 확인하겠습니다. [cs_policy_manual 1쪽] 2.1",
+        "분노", False)
+    assert not added and guarded.startswith("많이 답답하셨겠습니다.")
+    tests += 1
+    guarded, added = ensure_anger_acknowledgment(
+        "안내문 [cs_policy_manual 1쪽] 2.1", "분노", True)
+    assert not added and guarded == "안내문 [cs_policy_manual 1쪽] 2.1"
+    tests += 1
+
+    for emotion, uncertain in [("중립", False), ("불안", False),
+                               ("분노", False), ("분노", True)]:
         for decision in ["approve", "reject"]:
             captured = []
 
@@ -62,6 +79,10 @@ async def main():
             assert out["style"] == style and out["facts"] in captured[0]
             end = await graph.ainvoke(Command(resume=decision), cfg)
             assert end["status"] == ("approved_mock" if decision == "approve" else "rejected_mock")
+            if emotion == "분노" and not uncertain:
+                assert end["reply"].startswith(config.ANGER_ACKNOWLEDGMENT)
+                write_event = next(row for row in log.events if row["event"] == "write")
+                assert write_event["anger_acknowledgment_added"] is True
             tests += 1
 
     async def forbidden(_):
@@ -97,7 +118,7 @@ async def main():
     out = await graph.ainvoke({"message": MESSAGE}, {"configurable": {"thread_id": "citation"}})
     assert out["status"] == "review_required" and "__interrupt__" not in out
     tests += 1
-    print(f"PASS {tests}건: 감정 전달, 승인·거절·이관, 근거와 응답 보류. 실제 API 검증 아님.")
+    print(f"PASS {tests}건: 감정 전달·분노 공감 보완, 승인·거절·이관, 근거와 응답 보류. 실제 API 검증 아님.")
 
 
 if __name__ == "__main__":
